@@ -1,5 +1,33 @@
 # AI for Science 学习索引
 
+## 按编号选专题
+
+> 今天学 PY-007「变量与基本类型」。先检查基础，再分小节讲。练习我自己写，最后用表里的问题自查。
+
+| 专题表 | 固定编号 | 项数 |
+| --- | --- | ---: |
+| [Python](RoadmapStudy/01_Python.csv) | PY-001 ～ PY-057 | 57 |
+| [机器学习](RoadmapStudy/02_Machine_Learning.csv) | ML-001 ～ ML-048 | 48 |
+| [深度学习](RoadmapStudy/03_Deep_Learning.csv) | DL-001 ～ DL-048 | 48 |
+| [LLM 与 Agent](RoadmapStudy/04_LLM_Agent.csv) | LLM-001 ～ LLM-056 | 56 |
+| [AI4Sci 材料](RoadmapStudy/05_AI4Sci_Materials.csv) | MAT-001 ～ MAT-049 | 49 |
+| [AI4Sci Protein](RoadmapStudy/06_AI4Sci_Protein.csv) | PRO-001 ～ PRO-053 | 53 |
+
+**前置知识**列出建议先了解的专题编号，多个编号用空格分隔。比如学 PY-023「广播」前可以先看 PY-022「数组基础」。已熟悉的内容可以跳过。
+
+**学习日期**按 `YYYY-MM-DD` 记录最近一次学习或复习的日期。**掌握程度**由你自评，两列都可以留空。
+
+| 自评 | 判断标准 |
+| --- | --- |
+| 留空 | 还没评价 |
+| 不会 | 暂时不知道如何入手 |
+| 学习中 | 正在学，还没完成专题 |
+| 模糊 | 理解一部分，独立做题还需要提示 |
+| 会用 | 能独立解决相关问题 |
+| 能讲清 | 能独立应用，也能讲清原理和局限 |
+
+进度只更新上面的 CSV。[原始 Excel](RoadmapStudy/Original/六张知识查漏表.xlsx) 留作备份。
+
 ## 01 · [Python 基础与开发工具](01_python_basics/Notes.md)
 
 | 想做什么 | 跳转 |
