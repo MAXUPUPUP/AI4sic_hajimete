@@ -1,6 +1,6 @@
 ﻿ID,模块,知识点,自查问题,掌握程度,重要度,前置知识,学习日期,备注
-PY-001,环境与工具,安装与虚拟环境,能否用 conda、venv 或 uv 为每个项目建独立环境？为什么不能所有项目共用一个环境？,,核心,,,
-PY-002,环境与工具,包管理与依赖记录,pip 与 conda 装包有何区别？如何用 requirements.txt、environment.yml 或 pyproject.toml 记录依赖以便复现？,,核心,PY-001,,
+PY-001,环境与工具,安装与虚拟环境,能否用 conda、venv 或 uv 为每个项目建独立环境？为什么不能所有项目共用一个环境？,能讲清,核心,,2026-12-25,Conda 常用命令还需巩固
+PY-002,环境与工具,包管理与依赖记录,pip 与 conda 装包有何区别？如何用 requirements.txt、environment.yml 或 pyproject.toml 记录依赖以便复现？,会用,核心,PY-001,2026-12-25,常用命令和版本约束写法需要多练
 PY-003,环境与工具,Jupyter 与编辑器,Jupyter Notebook 与 VS Code 等编辑器各适合什么场景？Notebook 乱序执行会带来什么问题？,,核心,PY-001,,
 PY-004,环境与工具,命令行基础,能否在终端里切换目录、运行脚本、查看文件、设置环境变量？,学习中,核心,,2026-12-22,
 PY-005,环境与工具,Git 版本控制,commit、branch、push、pull、.gitignore 怎么用？为什么不要把数据和模型权重放进 Git？,学习中,核心,PY-004,2026-12-23,
